@@ -11,7 +11,7 @@ El repositorio **no incluye el juego**: solo el parche IPS que convierte el jueg
 ## Capturas
 | | |
 |---|---|
-| ![Pantalla de título](capturas/captura1.png) | ![Primera aparición de Hyakki](capturas/hyakki.png) |
+| ![Pantalla de título](capturas/captura1.png) | ![Primera aparición de Hyakki](capturas/Hyakki.png) |
 | Pantalla de título | Hyakki |
 | ![Shiratori](capturas/Shiratori.png) | ![Belgarder](capturas/sagihime.png) |
 | Shiratori | Sagihime |
