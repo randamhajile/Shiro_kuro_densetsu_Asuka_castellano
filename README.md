@@ -45,9 +45,9 @@ El resultado debe ser este:
 | | Valor |
 | --- | --- |
 | Tamaño | 737 280 bytes |
-| CRC32 | `cb10a3a9` |
-| MD5 | `044d780cdd8a9979779c3692e719ba1d` |
-| SHA-1 | `c6276809568768166b6b209afe6fac64f6b332ca` |
+| CRC32 | `50715f6f` |
+| MD5 | `a8520437acb361ad5d4839ceb4af3cff` |
+| SHA-1 | `ffde5d783efb4213c67389dd62d3e96e30abf112` |
 
 ## Qué hay en el repositorio
 
