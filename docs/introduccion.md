@@ -13,13 +13,12 @@ Entonces...
 
 De repente, se produjeron terremotos masivos y fenómenos meteorológicos extremos que dejaron el archipiélago japonés en un estado de devastación. Tras la intervención militar de Estados Unidos y la Unión Soviética, Japón quedó dividido en dos zonas distintas, y estalló una guerra de guerrillas centrada en Tokio.
 
-¿Podría ser esto un presagio del Armagedón, la guerra final?
+¿Podría ser esto un presagio del Apocalipsis?
 
 ¿Se trata de otro ataque contra la humanidad orquestado por Hyakki?
 
 En su búsqueda de la paz, Shiratori se propone enfrentarse al misterio de Asuka.
 
-Traducción realizada con la versión gratuita del traductor DeepL.com
 
 ## Créditos y Atribución
 
