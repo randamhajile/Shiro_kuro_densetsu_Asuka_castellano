@@ -1,10 +1,10 @@
-- Formato: imagen de disco FAT12 de 720 KB. Los capítulos (NO1–NO8, AUTOEXEC.BAS) son programas MSX-BASIC tokenizados. Cada línea tiene el puntero a la siguiente, el número de línea y el cuerpo. Hay que leerlas siguiendo los punteros, porque las constantes enteras contienen bytes cero.
-- Fuente personalizada: añade acentos, ñ, ¿ ¡ y « ». Códigos: á=0x80, é=0x81, í=0x82, ó=0x83, ú=0x84, ñ=0x86, ¿=0x88, ¡=0x89, «=0x8f, »=0x90. La comilla recta " se convierte en el glifo 0x91, así que el diálogo va entre « ». Faltan ō, à, è, ï, ô, —, … y °.
-- Dónde está el texto:
+- **Formato**: imagen de disco FAT12 de 720 KB. Los capítulos (NO1–NO8, AUTOEXEC.BAS) son programas MSX-BASIC tokenizados. Cada línea tiene el puntero a la siguiente, el número de línea y el cuerpo. Hay que leerlas siguiendo los punteros, porque las constantes enteras contienen bytes cero.
+- **Fuente personalizada**: añade acentos, ñ, ¿ ¡ y « ». Códigos: á=0x80, é=0x81, í=0x82, ó=0x83, ú=0x84, ñ=0x86, ¿=0x88, ¡=0x89, «=0x8f, »=0x90. La comilla recta " se convierte en el glifo 0x91, así que el diálogo va entre « ». Faltan ō, à, è, ï, ô, —, … y °.
+- **Dónde está el texto**:
   - NO1 lleva el texto en cadenas dentro del propio programa.
   - En el resto, los textos largos están en ficheros gráficos (T25, T34, T6, T7, T8) que se copian a VRAM. Una rutina en código máquina lee cada entrada, que es un byte de longitud seguido del texto. El programa la localiza con la constante QA=&H….
   - Cada bloque debe pesar menos de unos 27000 bytes. Más grande hace fallar la copia con «Illegal function call», y por eso se regruparon los textos.
-- Maquetación: las líneas se ajustan a 30 caracteres y se rellenan con espacios hasta 32. Cada página tiene unas 6 líneas y termina con «Pulsa RETURN». Los menús se limitan a 8 caracteres.
-- Reinserción: una entrada modificada se añade al final del bloque. Después se actualiza la constante QA y el tamaño del fichero.
-- Arreglos gráficos: se hicieron editando el BASIC. Hay rellenos negros contra las franjas de paleta, COLOR=NEW al inicio de NO5 para restaurar la paleta y pantallas de título y créditos con LOCATE. Los créditos finales acaban en un bucle sin fin.
-- Verificación: las comprobaciones han sido estáticas. La verificación real la hizo el equipo jugando en emulador.
+- **Maquetación**: las líneas se ajustan a 30 caracteres y se rellenan con espacios hasta 32. Cada página tiene unas 6 líneas y termina con «Pulsa RETURN». Los menús se limitan a 8 caracteres.
+- **Reinserción**: una entrada modificada se añade al final del bloque. Después se actualiza la constante QA y el tamaño del fichero.
+- **Arreglos gráficos**: se hicieron editando el BASIC. Hay rellenos negros contra las franjas de paleta, COLOR=NEW al inicio de NO5 para restaurar la paleta y pantallas de título y créditos con LOCATE. Los créditos finales acaban en un bucle sin fin.
+- **Verificación**: las comprobaciones han sido estáticas. La verificación real la hizo el equipo jugando en emulador.
