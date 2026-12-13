@@ -10,7 +10,8 @@
 - **Arreglos gráficos**: se hicieron editando el BASIC. Hay rellenos negros contra las franjas de paleta, COLOR=NEW al inicio de NO5 para restaurar la paleta y pantallas de título y créditos con LOCATE. Los créditos finales acaban en un bucle sin fin.
 
 ## Corrección de bugs
-- Texto vacío antes de «¡Espera, Hyakki!…»: el original mostraba un cuadro vacío. Ahora tiene su texto traducido, siguiendo un *gameplay* del juego original en cinta de casete
+- Texto vacío antes de «¡Espera, Hyakki!…»: el original mostraba un cuadro vacío. Ahora tiene el texto correspondiente, siguiendo un *gameplay* del juego original en cinta de casete
+- Aparición prematura de Hyakki en el mundo del rencor, lo que impedía leer conversaciones con dos personajes
 - Textos que pasaban demasiado rápido o se veían mal:
   - Pausa tras la frase de Belgarder («…zanjaré mi rencor hacia ti con Sagihime»): ahora hay un «Pulsa RETURN».
   - Esperas que faltaban: añadidas en NO8, líneas 581 y 1340, donde el texto no daba tiempo a leerlo.
