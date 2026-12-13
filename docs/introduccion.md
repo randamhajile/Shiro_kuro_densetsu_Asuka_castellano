@@ -7,7 +7,7 @@ Hyakki se dirigió a Shiratori como el «Wakaosa (Joven Líder) de Asuka», reve
 Posteriormente, Shiratori conoció al director Meguro, a Sagihime, a Murakami y a Kazama; despertó a sus propios poderes psíquicos y, finalmente, se enfrentó a Hyakki en una dimensión alternativa creada por este último.
 Por aquella época, el mundo se sumió en el caos y los corazones de las personas se volvieron oscuros y turbulentos.
 
-Tras haber adquirido notoriedad por el incidente anterior, las Naciones Unidas recurrieron al grupo para que investigara el Triángulo de las Bermudas. Utilizando el poder de la reencarnación —atravesando épocas como la Guerra de los Cien Años en Francia y el periodo Toyotomi en Japón—, intentaron desentrañar el misterio.
+Tras haber adquirido notoriedad por el incidente anterior, la ONU recurrió al grupo para que investigara el Triángulo de las Bermudas. Utilizando el poder de la reencarnación —atravesando épocas como la Guerra de los Cien Años en Francia y el periodo Toyotomi en Japón—, intentaron desentrañar el misterio.
 
 Entonces...
 
