@@ -1,2 +1,67 @@
-# Shiro_kuro_densetsu_Asuka_castellano
-Traducción al castellano de Shiro to Kuro no Densetsu - Asuka Hen para MSX
+# *La Leyenda de la luz y la oscuridad - Asuka* en castellano (MSX)
+Traducción completa al castellano del juego *Shiro to kuro no densetsu: Asuka hen* (Soft Wing, 1987) de MSX, que salió en versión de cinta de cassete y en una recopilación en disquete. En este caso se ha hecho a partir de la versión de disquete. Dicho juego es un *Adventure Game*, tal como se definía en la época.\
+El repositorio **no incluye el juego**: solo el parche IPS que convierte el juego al idioma castellano, con instrucciones para aplicarlo. Se ha probado su funcionamiento en el emulador openMSX con un Sony HB-F500 (MSX2 japonés).
+
+## Portadas
+| | |
+|---|---|
+| ![Pantalla de título](capturas/cf_raw20190930-0008.webp) | ![Portada de la edición recopilatoria en formato disquete](capturas/shiro_soshu.png) |
+| Portada del juego en la edición en cinta de cassete | Portada de la edición recopilatoria en formato disquete |
+
+## Capturas
+| | |
+|---|---|
+| ![Pantalla de título](capturas/captura_1.png) | ![Primera aparición de Hyakki](capturas/captura_2.png) |
+| Pantalla de título | Primera aparición de Hyakki |
+| ![Espacio en rojo](capturas/captura_3.png) | ![Belgarder](capturas/captura_4.png) |
+| Espacio en rojo | Belgarder |
+
+## Qué necesitas
+
+El juego correspondiente a la recopilación de la saga en formato DSK, exactamente este:
+
+| | Valor |
+| --- | --- |
+| Nombre habitual | `Legend of White and Black Compilation- Asuka-Hen (1991)(Soft Studio WING).dsk` |
+| Tamaño | 737 280 bytes |
+| CRC32 | `50fd1ae3` |
+| MD5 | `d7ce6d4fd5b6ee57f247df9a0e243be0` |
+| SHA-1 | `88b62a8625ee574e6660d184165f4a2997a06b9a` |
+
+El parche es [`releases/SKD_Hyakki_ES_v1.0.ips`](releases/SKD_Hyakki_ES_v1.0.ips), también disponible en la página de la release v1.0.
+
+## Cómo aplicar el parche
+
+Elige una de estas formas:
+
+
+**Con Floating IPS o Lunar IPS** (Windows): «Apply Patch», elige el `.ips` y después el DSK en japonés. Trabaja sobre una copia, porque Lunar IPS modifica el fichero elegido.
+
+
+El resultado debe ser este:
+
+| | Valor |
+| --- | --- |
+| Tamaño | 737 280 bytes |
+| CRC32 | `cb10a3a9` |
+| MD5 | `044d780cdd8a9979779c3692e719ba1d` |
+| SHA-1 | `c6276809568768166b6b209afe6fac64f6b332ca` |
+
+## Qué hay en el repositorio
+
+- `releases/SKD_Asuka_ES_v1.0.ips`: el parche.
+- `docs/`: solución, notas técnicas y otros datos.
+
+**No se incluyen ni el disquete original ni el traducido.**
+
+## Pruebas
+
+Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony HB-F500 (emulador openMSX), aplicando la solución que se encuentra en el fichero de [solución](docs/solucion.pdf).
+
+## Créditos
+
+* **Juego original:** 白と黒の伝説 ～アスカ編～ (Shiro to kuro no densetsu: Hyakki), Soft Studio Wing, 1987.
+* **Traducción inicial y corrección de bugs:** Claude.
+* **Traducción final, revisión y edición:** randamhajile.
+* **Imágenes de carátula:** Escaneos obtenidos con fines informativos y de preservación cultural a través de [Game Preservation Society (gamepres.org)](https://gamepres.org).
+* **Licencia:** Este es un proyecto de traducción realizado por fans sin ánimo de lucro. No se distribuye ningún archivo original del juego; para aplicar el parche es necesario disponer de una copia legítima del mismo.
