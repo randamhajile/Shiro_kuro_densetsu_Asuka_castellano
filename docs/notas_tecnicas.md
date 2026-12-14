@@ -10,6 +10,7 @@
 - **Maquetación**: las líneas se ajustan a 30 caracteres y se rellenan con espacios hasta 32. Cada página tiene unas 6 líneas y termina con «Pulsa RETURN». Los menús se limitan a 8 caracteres.
 - **Reinserción**: una entrada modificada se añade al final del bloque. Después se actualiza la constante QA y el tamaño del fichero.
 - **Arreglos gráficos**: se hicieron editando el BASIC. Hay rellenos negros contra las franjas de paleta, COLOR=NEW al inicio de NO5 para restaurar la paleta y pantallas de título y créditos con LOCATE. Los créditos finales acaban en un bucle sin fin.
+- **Créditos**: correcciones en los títulos de crédito finales por romanizaciones incorrectas del japonés
 
 ## Corrección de bugs
 - Texto vacío antes de «¡Espera, Hyakki!…»: el original mostraba un cuadro vacío. Ahora tiene el texto correspondiente, siguiendo un *gameplay* del juego original en cinta de casete
