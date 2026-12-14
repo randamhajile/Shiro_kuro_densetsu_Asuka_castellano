@@ -1,6 +1,6 @@
 # Introducción a la historia
 
-Shiratori, un periodista corriente, conoció a un médium llamado Hyakki mientras cubría un incendio en un hospital psiquiátrico.
+Shiratori, un periodista corriente, conoció a un psíquico llamado Hyakki mientras cubría un incendio en un hospital psiquiátrico.
 
 Hyakki se dirigió a Shiratori como el «Wakaosa (Joven Líder) de Asuka», revelándole que poseía habilidades psíquicas latentes.
 
