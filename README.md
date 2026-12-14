@@ -1,5 +1,5 @@
 # *La Leyenda de la luz y la oscuridad - Asuka* en castellano (MSX)
-Traducción completa al castellano del juego *Shiro to kuro no densetsu: Asuka hen* (Soft Wing, 1987) de MSX, que salió en versión de cinta de cassete y en una recopilación en disquete. En este caso se ha hecho a partir de la versión de disquete. Dicho juego es un *Adventure Game*, tal como se definía en la época.\
+Traducción completa al castellano del juego *Shiro to kuro no densetsu: Asuka hen* (Soft Wing, 1987) de MSX, que salió en versión de cinta de cassete y en una recopilación en disquete. En este caso se ha hecho a partir de la versión de disquete. Dicho juego es la tercera entrega de la saga y es un *Adventure Game*, tal como se definía en la época.\
 El repositorio **no incluye el juego**: solo el parche IPS que convierte el juego al idioma castellano, con instrucciones para aplicarlo. Se ha probado su funcionamiento en el emulador openMSX con un Sony HB-F500 (MSX2 japonés).
 
 ## Portadas
