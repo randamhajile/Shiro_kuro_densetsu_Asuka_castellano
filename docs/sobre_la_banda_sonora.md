@@ -23,4 +23,4 @@ La música volvió a correr a cargo del dúo formado por Haruhiko Souno y Masaha
 | 12 | 光と闇のテーマ | Tema de la luz y la oscuridad |
 
 ## Fuentes
-- [白と黒の伝説 アスカ編 オリジナル・サウンドトラックス – Project EGG]](https://www.amusement-center.com/project/egg/music/?product_id=5394)
+- [白と黒の伝説 アスカ編 オリジナル・サウンドトラックス – Project EGG](https://www.amusement-center.com/project/egg/music/?product_id=5394)
