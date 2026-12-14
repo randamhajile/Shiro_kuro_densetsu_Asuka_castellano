@@ -1,4 +1,5 @@
 ## Traducción
+- **Pantalla de título**: se ha añadido una "U" para que salga "ASUKA" en la pantalla de título, y no "ASKA" como en el juego original
 - **Formato**: imagen de disco FAT12 de 720 KB. Los capítulos (NO1–NO8, AUTOEXEC.BAS) son programas MSX-BASIC tokenizados. Cada línea tiene el puntero a la siguiente, el número de línea y el cuerpo. Hay que leerlas siguiendo los punteros, porque las constantes enteras contienen bytes cero.
 - **Fuente personalizada**: añade acentos, ñ, ¿ ¡ y « ». Códigos: á=0x80, é=0x81, í=0x82, ó=0x83, ú=0x84, ñ=0x86, ¿=0x88, ¡=0x89, «=0x8f, »=0x90. La comilla recta " se convierte en el glifo 0x91, así que el diálogo va entre « ». Faltan ō, à, è, ï, ô, —, … y °.
 - **Dónde está el texto**:
