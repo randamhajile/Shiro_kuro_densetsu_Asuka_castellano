@@ -11,6 +11,7 @@
 - **Reinserción**: una entrada modificada se añade al final del bloque. Después se actualiza la constante QA y el tamaño del fichero.
 - **Arreglos gráficos**: se hicieron editando el BASIC. Hay rellenos negros contra las franjas de paleta, COLOR=NEW al inicio de NO5 para restaurar la paleta y pantallas de título y créditos con LOCATE. Los créditos finales acaban en un bucle sin fin.
 - **Créditos**: correcciones en los títulos de crédito finales por romanizaciones incorrectas del japonés
+- **Uniformidad del título**: en el juego original, se utilizaba como subtítulo "ASKA" o "Asuka no tami". Se ha decidido usar en todos los casos "Asuka".
 
 ## Corrección de bugs
 - Texto vacío antes de «¡Espera, Hyakki!…»: el original mostraba un cuadro vacío. Ahora tiene el texto correspondiente, siguiendo un *gameplay* del juego original en cinta de casete
