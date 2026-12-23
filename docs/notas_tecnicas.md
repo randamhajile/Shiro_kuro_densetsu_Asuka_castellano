@@ -16,7 +16,7 @@
 
 ## Corrección de bugs
 - Texto vacío antes de «¡Espera, Hyakki!…»: el original mostraba un cuadro vacío. Ahora tiene el texto correspondiente, siguiendo un *gameplay* del juego original en cinta de casete
-- Aparición prematura de Hyakki en el mundo del rencor, lo que impedía leer conversaciones con dos personajes
+- Aparición prematura de Hyakki en el mundo del rencor, lo que impedía leer conversaciones con dos personajes. Ahora Hyakki aparece donde debería.
 - Textos que pasaban demasiado rápido o se veían mal:
   - Pausa tras la frase de Belgarder («…zanjaré mi rencor hacia ti con Sagihime»): ahora hay un «Pulsa RETURN».
   - Esperas que faltaban: añadidas en NO8, líneas 581 y 1340, donde el texto no daba tiempo a leerlo.
